@@ -1,0 +1,28 @@
+.play-field {
+  position: relative; /* Rất quan trọng để các điểm bên trong căn lề theo khung này */
+  width: 500px;
+  height: 400px;
+  border: 2px solid #333;
+  margin-top: 20px;
+  background-color: #f0f0f0;
+}
+
+.point {
+  position: absolute; /* Để dùng được top/left ngẫu nhiên */
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 2px solid #000;
+  background-color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  cursor: pointer;
+  /* Thêm dòng này để sau này làm hiệu ứng mất dần cho mượt */
+  transition: opacity 1s ease;
+}
+.point.fading {
+  opacity: 0;
+  pointer-events: none;
+}
